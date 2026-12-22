@@ -125,3 +125,12 @@ Jawaharlal Nehru Technological University Kakinada (JNTUK), India | June 2017 ‚Ä
 ---
 
 ‚≠ê Thanks for visiting my GitHub profile! Feel free to explore my repositories and projects.
+
+## Projects
+1. React Financial Dashboard
+Frontend
+- React.js, TypeScript
+- Redux Toolkit
+- Material UI
+- REST API integration
+https://greeshma473.github.io/react-financial-dashboard/
